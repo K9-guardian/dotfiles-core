@@ -37,5 +37,5 @@
   include_tasks: "../../dotfiles-core/tasks/dnf.yml"
   vars:
     dnf_packages:
-      - racket
+      - perl-File-Copy
   when: ansible_facts.os_family == 'RedHat'
