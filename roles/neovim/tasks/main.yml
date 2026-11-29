@@ -36,6 +36,13 @@
   register: treesitter_binstall
   changed_when: "'is already installed' not in treesitter_binstall.stdout"
 
+- name: Install dependencies for tree-sitter CLI
+  include_tasks: "../../dotfiles-core/tasks/dnf.yml"
+  vars:
+    dnf_packages:
+      - gcc
+  when: ansible_facts.os_family == 'RedHat'
+
 - name: Install formatters
   block:
     - name: Install ruff
