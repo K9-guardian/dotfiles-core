@@ -2,5 +2,6 @@ neovim_release_id: "349171501"
 neovim_release_tag_name: "v0.12.4"
 
 neovim_install_dir: "/opt/nvim"
+neovim_install_treesitter_deps: false
 neovim_osc52_enabled: false
 neovim_extra_config: ""

@@ -41,7 +41,7 @@
   vars:
     dnf_packages:
       - gcc
-  when: ansible_facts.os_family == 'RedHat'
+  when: neovim_install_treesitter_deps
 
 - name: Install formatters
   block:
