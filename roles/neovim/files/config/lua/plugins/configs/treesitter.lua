@@ -27,3 +27,5 @@ vim.keymap.set("n", "<C-S-o>", function()
 		end,
 	})
 end)
+
+pcall(require, "plugins.configs.treesitter.postinit")
